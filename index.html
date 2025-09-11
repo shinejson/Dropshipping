@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMCO956 VENTURES - Global Freight Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<header>
+    <nav>
+        <a href="#" class="logo" onclick="showPage('home')">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <i class="fas fa-ship"></i>
+                </div>
+                <span>SAMCO956</span>
+            </div>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li>
+                <a onclick="showPage('home')">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+            </li>
+            <li>
+                <a onclick="showPage('about')">
+                    <i class="fas fa-info-circle"></i>
+                    <span>About</span>
+                </a>
+            </li>
+            <li>
+                <a onclick="showPage('services')">
+                    <i class="fas fa-truck-loading"></i>
+                    <span>Services</span>
+                </a>
+            </li>
+            <li>
+                <a onclick="showPage('team')">
+                    <i class="fas fa-users"></i>
+                    <span>Team</span>
+                </a>
+            </li>
+            <li>
+                <a onclick="showPage('contact')">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact</span>
+                </a>
+            </li>
+            <li>
+                <a class="nav-cta" onclick="showPage('quote')">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                    <span>Get Quote</span>
+                </a>
+            </li>
+        </ul>
+        <button class="mobile-menu" onclick="toggleMobileMenu()">
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+        </button>
+    </nav>
+</header>
+
+    <main>
+        <!-- Home Page -->
+        <div id="home" class="page active">
+<!-- Image Slider Section -->
+<section class="slider-section">
+    <div class="slider-container">
+        <div class="slider">
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Cargo Ship">
+                <div class="slide-content">
+                    <h3>Ocean Freight Services</h3>
+                    <p>Global shipping with reliable timelines</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1434626881859-194d67b2b86f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Air Cargo">
+                <div class="slide-content">
+                    <h3>Air Freight Solutions</h3>
+                    <p>Fast delivery for time-sensitive shipments</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1504805572947-34fad45aed93?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Warehouse">
+                <div class="slide-content">
+                    <h3>Warehousing</h3>
+                    <p>Secure storage solutions worldwide</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Truck Transport">
+                <div class="slide-content">
+                    <h3>Land Transportation</h3>
+                    <p>Efficient road logistics network</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="img/sli3.jpg" alt="Logistics Management">
+                <div class="slide-content">
+                    <h3>Supply Chain Solutions</h3>
+                    <p>End-to-end logistics management</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation buttons -->
+        <button class="slider-btn prev-btn">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slider-btn next-btn">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        
+        <!-- Dots indicator -->
+        <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+            <span class="dot" data-slide="3"></span>
+            <span class="dot" data-slide="4"></span>
+        </div>
+    </div>
+</section>
+
+<!-- Los Angeles Warehousing Section -->
+<section class="la-warehousing">
+    <div class="container">
+        <div class="warehousing-content">
+            <h2 class="warehousing-title">LOS ANGELES WAREHOUSING<br>& TRANSPORTATION</h2>
+            <h3 class="warehousing-subtitle">SOLUTIONS FOR DRY, CHILL AND FROZEN GOODS</h3>
+            <p class="warehousing-description">
+                Whether you need to arrange rapid transport by air, sea, truck or rail, or solve for supply chain and fulfilment
+                challenges through partnership with a reliable warehouse partner on the U.S. West Coast, SAMCO956 can help with a
+                mix of food grade and dry/fak warehouse services. Please browse our site to learn more or contact us for
+                personalized service, it will be our pleasure to support you.
+            </p>
+            <button class="cta-button warehousing-cta" onclick="showPage('contact')">CONTACT SAMCO956 FOR SUPPORT & IDEAS</button>
+        </div>
+        
+        <div class="warehousing-image">
+            <img src="img/deli.png" alt="SAMCO956 Logistics Truck">
+        </div>
+    </div>
+</section>
+
+            <section class="services-showcase">
+                <div class="container">
+                    <h2 class="section-tit">Our Services</h2>
+                    <p class="section-subtitle">Comprehensive logistics solutions tailored to meet your business requirements</p>
+                    
+                    <div class="services-grid">
+                        <div class="service-card" style="background-image: url('https://images.unsplash.com/photo-1434626881859-194d67b2b86f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                            <div class="service-overlay"></div>
+                            <div class="service-icon">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Air Freight</h3>
+                                <p>Fast, reliable air cargo services to destinations worldwide with time-sensitive delivery options.</p>
+                                <a href="#" class="service-link" onclick="showPage('services')">
+                                    Learn more <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="service-card" style="background-image: url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                            <div class="service-overlay"></div>
+                            <div class="service-icon">
+                                <i class="fas fa-ship"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Sea Freight</h3>
+                                <p>Cost-effective ocean freight solutions with FCL and LCL options for all your shipping needs.</p>
+                                <a href="#" class="service-link" onclick="showPage('services')">
+                                    Learn more <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="service-card" style="background-image: url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                            <div class="service-overlay"></div>
+                            <div class="service-icon">
+                                <i class="fas fa-truck"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Land Transport</h3>
+                                <p>Efficient road transportation services for local and cross-border deliveries with real-time tracking.</p>
+                                <a href="#" class="service-link" onclick="showPage('services')">
+                                    Learn more <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="service-card" style="background-image: url('https://images.unsplash.com/photo-1504805572947-34fad45aed93?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                            <div class="service-overlay"></div>
+                            <div class="service-icon">
+                                <i class="fas fa-warehouse"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Warehousing</h3>
+                                <p>Secure storage solutions with inventory management and distribution services.</p>
+                                <a href="#" class="service-link" onclick="showPage('services')">
+                                    Learn more <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                            <div class="service-card" style="background-image: url('https://images.unsplash.com/photo-1504805572947-34fad45aed93?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                            <div class="service-overlay"></div>
+                            <div class="service-icon">
+                                <i class="fas fa-warehouse"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Warehousing</h3>
+                                <p>Secure storage solutions with inventory management and distribution services.</p>
+                                <a href="#" class="service-link" onclick="showPage('services')">
+                                    Learn more <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                            <div class="service-card" style="background-image: url('https://images.unsplash.com/photo-1504805572947-34fad45aed93?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                            <div class="service-overlay"></div>
+                            <div class="service-icon">
+                                <i class="fas fa-warehouse"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Warehousing</h3>
+                                <p>Secure storage solutions with inventory management and distribution services.</p>
+                                <a href="#" class="service-link" onclick="showPage('services')">
+                                    Learn more <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+    <section class="clients-section">
+    <div class="container">
+        <h2 class="section-title">Trusted by Industry Leaders</h2>
+        <div class="clients-grid">
+            <div class="client-logo">
+                <div class="logo-container">
+                    <i class="fas fa-building"></i>
+                </div>
+                <span class="client-name">Corporate Partners</span>
+            </div>
+            <div class="client-logo">
+                <div class="logo-container">
+                    <i class="fas fa-industry"></i>
+                </div>
+                <span class="client-name">Manufacturing</span>
+            </div>
+            <div class="client-logo">
+                <div class="logo-container">
+                    <i class="fas fa-store"></i>
+                </div>
+                <span class="client-name">Retail Chains</span>
+            </div>
+            <div class="client-logo">
+                <div class="logo-container">
+                    <i class="fas fa-boxes"></i>
+                </div>
+                <span class="client-name">Distribution</span>
+            </div>
+            <div class="client-logo">
+                <div class="logo-container">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <span class="client-name">Global Trade</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+            <section class="stats-section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h3>15+</h3>
+                            <p>Years of Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>500+</h3>
+                            <p>Satisfied Clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Countries Served</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>Customer Support</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+<section class="cta-section">
+    <div class="container">
+        <div class="recent-posts">
+            <h3 class="posts-title">Recent Insights & News</h3>
+            <!-- In your CTA section, update the post cards with proper links -->
+<div class="posts-grid">
+    <div class="post-card" style="background-image: url('https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+        <div class="post-overlay"></div>
+        <div class="post-content">
+            <span class="post-category">Logistics</span>
+            <h4><a href="article-1.html" class="post-link">Optimizing Supply Chain Efficiency in 2024</a></h4>
+            <p class="post-excerpt">Discover the latest strategies for streamlining your supply chain operations and reducing costs while maintaining quality service.</p>
+            <a href="article-1.html" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+    
+    <div class="post-card" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+        <div class="post-overlay"></div>
+        <div class="post-content">
+            <span class="post-category">Warehousing</span>
+            <h4><a href="article-2.html" class="post-link">Modern Warehouse Management Techniques</a></h4>
+            <p class="post-excerpt">Learn how innovative warehouse management systems can transform your inventory control and order fulfillment processes.</p>
+            <a href="article-2.html" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+    
+    <div class="post-card" style="background-image: url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+        <div class="post-overlay"></div>
+        <div class="post-content">
+            <span class="post-category">Shipping</span>
+            <h4><a href="article-3.html" class="post-link">International Shipping Regulations Update</a></h4>
+            <p class="post-excerpt">Stay compliant with the latest changes in international shipping regulations and customs requirements across major trade routes.</p>
+            <a href="article-3.html" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+</div>
+        </div>
+    </div>
+            <div class="cta-content">
+            <h2 class="section-tit">Ready to streamline your logistics?</h2>
+            <p class="section-subtitle">Get a customized quote for your shipping needs from our experts</p>
+            <button class="cta-button" onclick="showPage('quote')">Request a Quote</button>
+        </div>
+</section>
+        </div>
+
+        <!-- About Page -->
+        <div id="about" class="page">
+            <section class="about-hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>About SAMCO956 VENTURES</h1>
+                        <p>Your trusted partner in global logistics and freight forwarding</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-content">
+                <div class="container">
+                    <div class="about-grid">
+                        <div>
+                            <h2 class="section-title" style="text-align: left;">Company Overview</h2>
+                            <p style="margin-bottom: 1.5rem;">SAMCO956 VENTURES is a leading freight forwarding company specializing in air, sea, and land transportation. With over 15 years of experience, we help businesses move goods efficiently across borders with our trusted logistics services.</p>
+                            
+                            <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--primary);">Our Mission</h3>
+                            <p>To make global trade easier, faster, and more accessible through exceptional service, building long-term relationships, and delivering value to our clients every day.</p>
+                        </div>
+                        <div class="about-image">
+                            <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Modern logistics facility">
+                        </div>
+                    </div>
+
+                    <h2 class="section-title" style="margin-top: 4rem;">Our Values</h2>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Reliability</h3>
+                            <p>Consistent, dependable service you can count on for all your logistics needs</p>
+                        </div>
+
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h3>Efficiency</h3>
+                            <p>Streamlined processes that save you time and reduce operational costs</p>
+                        </div>
+
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h3>Partnership</h3>
+                            <p>We work closely with you to understand and meet your specific requirements</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Services Page -->
+        <div id="services" class="page">
+            <div class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                <div class="container">
+                    <div class="page-hero-content">
+                        <h1>Our Services</h1>
+                        <p>Comprehensive logistics solutions for your business</p>
+                    </div>
+                </div>
+            </div>
+
+            <section class="services-detail">
+                <div class="container">
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Air Freight</h3>
+                                <p>Our air freight solutions ensure that your goods are transported swiftly across international borders, with guaranteed on-time delivery. We handle everything from documentation to customs clearance.</p>
+                                <ul class="service-features">
+                                    <li>Worldwide coverage</li>
+                                    <li>Time-sensitive delivery</li>
+                                    <li>Secure handling</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-ship"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Sea Freight</h3>
+                                <p>Ideal for large, bulk shipments, our sea freight services provide a cost-effective way to move goods globally. We offer FCL and LCL options tailored to your needs.</p>
+                                <ul class="service-features">
+                                    <li>FCL and LCL options</li>
+                                    <li>Global port coverage</li>
+                                    <li>Cost-effective solutions</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-truck"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Land Transport</h3>
+                                <p>From last-mile delivery to cross-country transport, our land logistics services cover it all. We ensure your shipments arrive on time with real-time tracking.</p>
+                                <ul class="service-features">
+                                    <li>Local and cross-border</li>
+                                    <li>Real-time tracking</li>
+                                    <li>Safe and secure</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-warehouse"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Warehousing</h3>
+                                <p>Flexible storage solutions to meet your needs. Secure facilities with real-time inventory management and distribution services.</p>
+                                <ul class="service-features">
+                                    <li>Secure facilities</li>
+                                    <li>Inventory management</li>
+                                    <li>Flexible options</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-file-contract"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Customs Clearance</h3>
+                                <p>Expert handling of all customs documentation and procedures to ensure smooth border crossings and compliance with regulations.</p>
+                                <ul class="service-features">
+                                    <li>Expert documentation</li>
+                                    <li>Regulatory compliance</li>
+                                    <li>Fast processing</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <div class="service-content">
+                                <h3>Supply Chain Solutions</h3>
+                                <p>End-to-end logistics management tailored to your specific industry requirements, optimizing your supply chain for efficiency.</p>
+                                <ul class="service-features">
+                                    <li>End-to-end solutions</li>
+                                    <li>Industry specific</li>
+                                    <li>Efficiency optimization</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Team Page -->
+        <div id="team" class="page">
+            <section class="team-hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Meet Our Team</h1>
+                        <p>Experienced professionals dedicated to your logistics success</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="container">
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-photo" style="background-image: url('https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');"></div>
+                        <div class="team-info">
+                            <h3>Samuel Mensah</h3>
+                            <span class="role">CEO & Founder</span>
+                            <p>15+ years in logistics and supply chain management with expertise in international freight operations.</p>
+                        </div>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-photo" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');"></div>
+                        <div class="team-info">
+                            <h3>Comfort Owusu</h3>
+                            <span class="role">Operations Director</span>
+                            <p>Oversees all logistics operations with a focus on efficiency and customer satisfaction.</p>
+                        </div>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-photo" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');"></div>
+                        <div class="team-info">
+                            <h3>Kwame Asante</h3>
+                            <span class="role">Head of Air Freight</span>
+                            <p>Specializes in time-sensitive air cargo solutions with global carrier relationships.</p>
+                        </div>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-photo" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');"></div>
+                        <div class="team-info">
+                            <h3>Abena Sarpong</h3>
+                            <span class="role">Customs Specialist</span>
+                            <p>Expert in customs regulations and documentation for smooth border crossings.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact Page -->
+        <div id="contact" class="page">
+            <section class="contact-hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Contact Us</h1>
+                        <p>Get in touch with our logistics experts</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-section">
+                <div class="container">
+                    <div class="contact-grid">
+                        <div class="form-container">
+                            <h2 class="mb-4">Get in Touch</h2>
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <select id="subject" name="subject" required>
+                                        <option value="">Select a topic</option>
+                                        <option value="general">General Inquiry</option>
+                                        <option value="support">Service Information</option>
+                                        <option value="partnership">Partnership</option>
+                                        <option value="billing">Billing Question</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" name="message" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="cta-button">Send Message</button>
+                            </form>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h3>Email Us</h3>
+                                    <p>samcoventures956@gmail.com</p>
+                                    <p>Available 24/7</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h3>Call Us</h3>
+                                    <p>(024) 563-3238</p>
+                                    <p>Mon-Fri 8AM-6PM GMT</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h3>Visit Us</h3>
+                                    <p>H/NO. 496/N2C2, Behind Tema Community 2 Police Station</p>
+                                    <p>Greater Accra, Tema, Ghana</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.8726089505814!2d-0.0025449!3d5.6395835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdf9096d2b93733%3A0x1e3b7e47a37b0c78!2sTema%20Community%202%2C%20Tema%2C%20Ghana!5e0!3m2!1sen!2sus!4v1699123456789!5m2!1sen!2sus"
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Quote Page -->
+        <div id="quote" class="page">
+            <div class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                <div class="container">
+                    <div class="page-hero-content">
+                        <h1>Request a Quote</h1>
+                        <p>Get a customized logistics solution for your business needs</p>
+                    </div>
+                </div>
+            </div>
+
+            <section class="contact-section">
+                <div class="container">
+                    <div class="form-container" style="max-width: 800px; margin: 0 auto;">
+                        <h2 class="text-center mb-4">Tell Us About Your Shipping Needs</h2>
+                        <form id="quoteForm">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                                <div class="form-group">
+                                    <label for="businessName">Business Name</label>
+                                    <input type="text" id="businessName" name="businessName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactName">Contact Name</label>
+                                    <input type="text" id="contactName" name="contactName" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address</label>
+                                <input type="email" id="contactEmail" name="contactEmail" required>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                                <div class="form-group">
+                                    <label for="serviceType">Service Needed</label>
+                                    <select id="serviceType" name="serviceType" required>
+                                        <option value="">Select service type</option>
+                                        <option value="air">Air Freight</option>
+                                        <option value="sea">Sea Freight</option>
+                                        <option value="land">Land Transport</option>
+                                        <option value="warehouse">Warehousing</option>
+                                        <option value="multiple">Multiple Services</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cargoType">Cargo Type</label>
+                                    <select id="cargoType" name="cargoType" required>
+                                        <option value="">Select cargo type</option>
+                                        <option value="general">General Merchandise</option>
+                                        <option value="perishable">Perishable Goods</option>
+                                        <option value="hazardous">Hazardous Materials</option>
+                                        <option value="oversized">Oversized Cargo</option>
+                                        <option value="documents">Documents</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                                <div class="form-group">
+                                    <label for="origin">Origin</label>
+                                    <input type="text" id="origin" name="origin" required placeholder="City, Country">
+                                </div>
+                                <div class="form-group">
+                                    <label for="destination">Destination</label>
+                                    <input type="text" id="destination" name="destination" required placeholder="City, Country">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="cargoDetails">Cargo Details (Dimensions, Weight, etc.)</label>
+                                <textarea id="cargoDetails" name="cargoDetails" rows="3" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="timeline">Preferred Timeline</label>
+                                <textarea id="timeline" name="timeline" rows="2" placeholder="Any specific deadlines or time constraints?"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="specialRequirements">Special Requirements</label>
+                                <textarea id="specialRequirements" name="specialRequirements" rows="4" placeholder="Any specific needs or customizations?"></textarea>
+                            </div>
+                            <button type="submit" class="cta-button">Request Quote</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- FAQ Page -->
+        <div id="faq" class="page">
+            <div class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                <div class="container">
+                    <div class="page-hero-content">
+                        <h1>Frequently Asked Questions</h1>
+                        <p>Everything you need to know about our freight services</p>
+                    </div>
+                </div>
+            </div>
+
+            <section class="faq-section">
+                <div class="container">
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <span>What documents are required for international shipping?</span>
+                            <span>+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Required documents typically include commercial invoice, packing list, certificate of origin, bill of lading/air waybill, and any specific permits or licenses for regulated goods. Our team will guide you through the exact documentation needed for your specific shipment.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <span>How do you handle customs clearance?</span>
+                            <span>+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We have experienced customs brokers who handle all aspects of customs clearance, including documentation preparation, duty and tax calculations, and communication with customs authorities. We ensure compliance with all regulations to prevent delays.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <span>What is the difference between FCL and LCL shipping?</span>
+                            <span>+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>FCL (Full Container Load) means your goods occupy an entire container, while LCL (Less than Container Load) means your shipment shares container space with other cargo. FCL is typically faster and more secure, while LCL is more cost-effective for smaller shipments.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <span>How are shipping costs calculated?</span>
+                            <span>+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Shipping costs are based on multiple factors including weight, dimensions, origin/destination, service type (air/sea/land), cargo value, insurance requirements, and any special handling needs. We provide transparent pricing with no hidden fees.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <span>Do you offer cargo insurance?</span>
+                            <span>+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we offer comprehensive cargo insurance options to protect your shipment against loss or damage during transit. We can tailor coverage to match the specific value and risk profile of your goods.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <span>How can I track my shipment?</span>
+                            <span>+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We provide real-time tracking through our online portal. You'll receive a tracking number and regular updates via email or SMS. Our customer service team is also available to provide status updates on your shipment.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SAMCO956 VENTURES</h3>
+                    <p>Your trusted partner for global freight forwarding and logistics solutions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a onclick="showPage('home')">Home</a>
+                    <a onclick="showPage('about')">About Us</a>
+                    <a onclick="showPage('services')">Services</a>
+                    <a onclick="showPage('contact')">Contact</a>
+                    <a onclick="showPage('quote')">Get Quote</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> H/NO. 496/N2C2, Behind Tema Community 2 Police Station</p>
+                    <p><i class="fas fa-phone"></i> (024) 563-3238</p>
+                    <p><i class="fas fa-envelope"></i> samcoventures956@gmail.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <a>Air Freight</a>
+                    <a>Sea Freight</a>
+                    <a>Land Transport</a>
+                    <a>Warehousing</a>
+                    <a>Customs Clearance</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SAMCO956 VENTURES. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
